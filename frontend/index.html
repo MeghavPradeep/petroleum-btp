@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crude petroleum trade network</title>
+  <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+  <style>
+    body{margin:0;font:14px system-ui;color:#102a43;background:#f5f7fa}
+    header{padding:16px;background:#102a43;color:white}
+    main{display:grid;grid-template-columns:300px 1fr;gap:16px;padding:16px}
+    aside,.card{background:white;border-radius:10px;padding:16px;box-shadow:0 2px 8px #102a431c}
+    label{display:block;font-weight:650;margin-top:14px}
+    input,button{width:100%;box-sizing:border-box;margin-top:8px}
+    input[type=range]{accent-color:#147d92}
+    button{padding:9px;border:0;border-radius:6px;background:#147d92;color:white;font-weight:650;cursor:pointer}
+    #cy{height:calc(100vh - 150px);min-height:520px;background:#f8fafc;border-radius:8px}
+    .muted{color:#627d98;line-height:1.5}
+    #status{overflow-wrap:anywhere}
+    #empty-state{height:calc(100vh - 150px);min-height:520px;display:grid;place-items:center;
+      padding:24px;box-sizing:border-box;text-align:center;background:#f8fafc;border-radius:8px}
+    #empty-state article{max-width:560px}
+    #empty-state h2{margin-top:0;color:#102a43}
+    #empty-state code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;background:#eaf1f7;
+      padding:10px;border-radius:6px;text-align:left}
+    #empty-state a{color:#147d92;font-weight:650}
+    @media(max-width:800px){main{grid-template-columns:1fr}#cy{height:65vh}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Crude petroleum trade network</h1>
+    <div style="color:#d9eaf7">Observed monthly country-to-country trade · UN Comtrade HS 2709</div>
+  </header>
+  <main>
+    <aside>
+      <label for="lookback">Lookback window: <span id="lookback-value">12 months</span></label>
+      <input id="lookback" type="range" min="1" max="60" value="12">
+      <p class="muted">The network sums bilateral trade from the selected number of months through the latest month in the downloaded data.</p>
+      <button id="load">Load network</button>
+      <label for="search">Find country (ISO3)</label>
+      <input id="search" placeholder="USA">
+      <p id="status" class="muted">Loading network…</p>
+    </aside>
+    <section class="card">
+      <div id="empty-state"><article>
+        <h2>Trade data is not installed</h2>
+        <p id="empty-message" class="muted">The network needs monthly bilateral UN Comtrade records for HS 2709.</p>
+        <p class="muted">Set a UN Comtrade API key, then run this command from the project folder:</p>
+        <code>COMTRADE_API_KEY=your_key .venv/bin/python scripts/download_comtrade.py</code>
+        <p class="muted"><a href="https://uncomtrade.org/docs/un-comtrade-api/" target="_blank" rel="noreferrer">Get an API key and read Comtrade API instructions</a></p>
+      </article></div>
+      <div id="cy" hidden></div>
+    </section>
+  </main>
+  <script>
+    const api=window.API_BASE||location.origin;
+    const status=document.querySelector('#status');
+    const lookback=document.querySelector('#lookback');
+    const edgeLimit=1800;
+    let cy,summary='',weightUnit='USD';
+    function updateLabel(){lookbackValue.textContent=`${lookback.value} month${lookback.value==='1'?'':'s'}`}
+    const lookbackValue=document.querySelector('#lookback-value');
+    updateLabel();
+    function query(){return new URLSearchParams({product:'country_hs2709',lookback_months:lookback.value})}
+    async function load(){
+      status.textContent='Loading network…';
+      const params=query();
+      const response=await fetch(`${api}/api/network/comtrade_observed?${params}`);
+      if(!response.ok){
+        if(cy){cy.destroy();cy=null}
+        summary='';
+        let message=await response.text();
+        try{message=JSON.parse(message).detail||message}catch{}
+        document.querySelector('#empty-message').textContent=message;
+        document.querySelector('#empty-state').hidden=false;
+        document.querySelector('#cy').hidden=true;
+        status.textContent='Trade data is unavailable. See the instructions in the graph panel.';
+        return;
+      }
+      const graph=await response.json();
+      document.querySelector('#empty-state').hidden=true;
+      document.querySelector('#cy').hidden=false;
+      weightUnit=graph.metadata.weight_unit||'USD';
+      const visible=[...graph.edges].sort((a,b)=>b.weight-a.weight).slice(0,edgeLimit);
+      const maximum=visible.reduce((value,edge)=>Math.max(value,edge.weight),1);
+      const elements=[...graph.nodes.map(node=>({data:node})),
+        ...visible.map((edge,i)=>({data:{id:'e'+i,source:edge.source,target:edge.target,
+          weight:edge.weight,width:.55+3.2*(edge.weight/maximum)}}))];
+      if(cy)cy.destroy();
+      cy=cytoscape({container:document.querySelector('#cy'),elements,minZoom:.12,maxZoom:4,
+        wheelSensitivity:.18,pixelRatio:'auto',layout:{name:'cose',animate:'end',animationDuration:650,
+          fit:true,padding:30,nodeRepulsion:9000,idealEdgeLength:85,numIter:250},style:[
+          {selector:'node',style:{label:'',color:'#102a43','font-size':10,'text-background-color':'#fff',
+            'text-background-opacity':.9,'text-background-padding':2,'background-color':'#147d92',
+            width:7,height:7,'border-width':1,'border-color':'#fff'}},
+          {selector:'node.hover',style:{label:'data(id)','font-weight':700,width:9,height:9}},
+          {selector:'edge',style:{'curve-style':'bezier','target-arrow-shape':'triangle',
+            'target-arrow-color':'#9fb3c8','line-color':'#9fb3c8',width:'data(width)',opacity:.48}},
+          {selector:'.hi',style:{'background-color':'#d64545','line-color':'#d64545',
+            'target-arrow-color':'#d64545',opacity:.95}},
+          {selector:'edge:selected',style:{'line-color':'#d64545','target-arrow-color':'#d64545',opacity:1}}
+        ]});
+      cy.on('mouseover','node',event=>{event.target.addClass('hover');
+        const d=event.target.data();status.textContent=`${d.id} | exports $${Number(d.export_total).toLocaleString()} | imports $${Number(d.import_total).toLocaleString()}`});
+      cy.on('mouseout','node',event=>{event.target.removeClass('hover');restoreSummary()});
+      cy.on('tap','node',event=>{const d=event.target.data();
+        status.textContent=`${d.id} | exports $${Number(d.export_total).toLocaleString()} | imports $${Number(d.import_total).toLocaleString()}`});
+      cy.on('tap','edge',event=>{const e=event.target.data();
+        status.textContent=`${e.source} → ${e.target} | $${Number(e.weight).toLocaleString(undefined,{maximumFractionDigits:2})} ${weightUnit}`});
+      const meta=graph.metadata;
+      const shown=visible.length===graph.edges.length?`${visible.length} edges`:`${visible.length} of ${graph.edges.length} edges displayed`;
+      const months=meta.coverage.months_with_data.length;
+      summary=`${meta.period} · ${months} months with data · ${meta.coverage.reporter_count} reporters · `+
+        `${graph.nodes.length} countries · ${shown} · <a href="${api}/api/network/comtrade_observed/edges.csv?${params}">Download edges (CSV)</a>`;
+      restoreSummary();
+    }
+    function restoreSummary(){status.innerHTML=summary||'Network unavailable.'}
+    document.querySelector('#load').onclick=()=>load().catch(error=>status.textContent=error.message);
+    lookback.oninput=updateLabel;
+    lookback.onchange=()=>load().catch(error=>status.textContent=error.message);
+    document.querySelector('#search').oninput=event=>{
+      if(!cy)return;
+      cy.elements().removeClass('hi');
+      const term=event.target.value.toLowerCase();
+      if(term)cy.nodes().filter(node=>node.id().toLowerCase().includes(term)).addClass('hi');
+    };
+    load().catch(error=>status.textContent=`Backend error: ${error.message}`);
+  </script>
+</body>
+</html>

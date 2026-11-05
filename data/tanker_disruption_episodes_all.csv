@@ -1,0 +1,75 @@
+chokepoint,start,end,days_below_75pct,baseline_tankers_per_day,avg_7d_during,worst_pct,worst_day,lost_tanker_transits,cause,confidence
+Bohai Strait,2019-08-13,2019-08-17,5,32.5,21.0,-37.1,2019-08-16,58,unexplained,none
+Bohai Strait,2019-10-06,2019-10-20,15,35.0,21.1,-47.7,2019-10-09,209,unexplained,none
+Bohai Strait,2019-11-15,2019-11-24,10,34.0,21.9,-44.1,2019-11-19,121,unexplained,none
+Strait of Hormuz,2019-11-18,2019-11-25,8,44.5,29.9,-36.7,2019-11-20,117,unexplained,none
+Strait of Hormuz,2019-12-09,2019-12-12,4,42.5,30.1,-30.3,2019-12-11,49,unexplained,none
+Tsugaru Strait,2019-12-31,2020-01-05,6,12.0,8.0,-46.4,2020-01-02,24,"seasonal winter weather (pattern, not verified per date)",pattern
+Bohai Strait,2020-02-14,2020-02-19,6,41.0,27.8,-35.2,2020-02-16,79,unexplained,none
+Cape of Good Hope,2020-03-21,2020-03-27,7,12.0,8.4,-33.3,2020-03-26,25,COVID-19 oil demand collapse,likely
+Lombok Strait,2020-03-25,2020-03-28,4,8.0,5.6,-33.9,2020-03-26,10,COVID-19 oil demand collapse,likely
+Tsugaru Strait,2020-04-20,2020-04-27,8,13.0,9.1,-38.5,2020-04-22,31,COVID-19 oil demand collapse,likely
+Suez Canal,2020-06-11,2020-06-15,5,19.0,13.2,-33.1,2020-06-12,29,COVID demand trough + OPEC+ 9.7 mb/d cut (from May 2020),likely
+Suez Canal,2020-07-10,2020-07-18,9,18.0,12.2,-36.5,2020-07-16,52,COVID demand trough + OPEC+ 9.7 mb/d cut (from May 2020),likely
+Strait of Hormuz,2020-11-18,2020-11-28,11,51.5,34.2,-35.0,2020-11-20,190,unexplained,none
+Strait of Hormuz,2020-12-11,2020-12-19,9,49.0,34.0,-32.9,2020-12-12,135,unexplained,none
+Tsugaru Strait,2020-12-16,2020-12-21,6,12.5,6.5,-62.6,2020-12-19,36,"seasonal winter weather (pattern, not verified per date)",pattern
+Oresund Strait,2020-12-30,2021-01-02,4,13.0,9.1,-33.0,2021-01-01,16,unexplained,none
+Tsugaru Strait,2021-02-01,2021-02-04,4,11.0,7.4,-36.4,2021-02-02,14,"seasonal winter weather (pattern, not verified per date)",pattern
+Yucatan Channel,2021-02-21,2021-02-25,5,23.0,15.7,-37.3,2021-02-23,36,Winter Storm Uri shuts Texas Gulf Coast refineries/ports,confirmed
+Suez Canal,2021-03-25,2021-04-01,8,16.0,7.5,-75.0,2021-03-29,68,Ever Given grounding,confirmed
+Bab el-Mandeb Strait,2021-03-28,2021-04-02,6,19.0,13.0,-35.3,2021-03-31,36,Ever Given grounding (queue backs up south),confirmed
+Oresund Strait,2021-05-22,2021-05-26,5,13.0,9.5,-29.7,2021-05-25,18,unexplained,none
+Makassar Strait,2021-07-28,2021-08-01,5,6.0,4.0,-40.5,2021-07-30,10,unexplained,none
+Bohai Strait,2021-07-30,2021-08-04,6,39.0,28.0,-29.7,2021-07-31,66,unexplained,none
+Tsugaru Strait,2021-08-12,2021-08-16,5,13.0,8.5,-36.3,2021-08-12,23,unexplained,none
+Makassar Strait,2021-09-12,2021-09-17,6,6.0,3.9,-40.5,2021-09-15,13,unexplained,none
+Panama Canal,2021-09-30,2021-10-03,4,13.0,9.2,-30.8,2021-10-01,15,unexplained,none
+Bohai Strait,2021-11-08,2021-11-11,4,37.0,25.9,-34.0,2021-11-10,44,unexplained,none
+Tsugaru Strait,2021-11-23,2021-11-28,6,13.0,8.5,-39.6,2021-11-27,27,"seasonal winter weather (pattern, not verified per date)",pattern
+Tsugaru Strait,2021-12-15,2021-12-18,4,13.0,8.4,-44.0,2021-12-18,19,"seasonal winter weather (pattern, not verified per date)",pattern
+Makassar Strait,2022-01-02,2022-01-07,6,6.0,4.2,-33.3,2022-01-06,11,unexplained,none
+Makassar Strait,2022-01-20,2022-01-24,5,6.0,4.2,-33.3,2022-01-23,9,unexplained,none
+Lombok Strait,2022-02-20,2022-02-26,7,7.0,4.3,-46.9,2022-02-25,19,unexplained,none
+Bosporus Strait,2022-04-03,2022-04-08,6,24.0,14.7,-50.0,2022-04-06,56,Drifting Ukraine-war mines; Bosporus suspended 26 Mar 2022,likely
+Makassar Strait,2022-05-09,2022-05-12,4,5.5,3.6,-42.9,2022-05-10,8,unexplained,none
+Makassar Strait,2022-05-30,2022-06-02,4,6.0,4.0,-35.7,2022-06-01,8,unexplained,none
+Makassar Strait,2022-08-01,2022-08-04,4,6.0,4.1,-33.3,2022-08-02,8,unexplained,none
+Luzon Strait,2022-09-02,2022-09-08,7,28.5,18.8,-40.9,2022-09-06,68,Typhoon Hinnamnor,likely
+Sunda Strait,2022-11-29,2022-12-02,4,12.0,8.2,-32.1,2022-11-30,15,unexplained,none
+Tsugaru Strait,2022-11-30,2022-12-05,6,13.0,8.9,-33.0,2022-11-30,25,"seasonal winter weather (pattern, not verified per date)",pattern
+Tsugaru Strait,2022-12-15,2022-12-20,6,12.5,7.2,-48.8,2022-12-18,32,"seasonal winter weather (pattern, not verified per date)",pattern
+Tsugaru Strait,2023-01-04,2023-01-07,4,12.0,8.6,-28.6,2023-01-04,14,"seasonal winter weather (pattern, not verified per date)",pattern
+Luzon Strait,2023-05-29,2023-06-04,7,24.0,13.4,-55.4,2023-05-31,74,Super Typhoon Mawar,likely
+Tsugaru Strait,2023-11-07,2023-11-12,6,13.0,8.7,-37.1,2023-11-11,26,"seasonal winter weather (pattern, not verified per date)",pattern
+Tsugaru Strait,2023-11-19,2023-11-25,7,12.5,8.2,-46.2,2023-11-24,30,"seasonal winter weather (pattern, not verified per date)",pattern
+Strait of Hormuz,2023-11-20,2023-12-02,13,61.0,41.7,-33.4,2023-11-25,251,unexplained,none
+Strait of Hormuz,2023-12-17,2023-12-20,4,53.0,38.5,-28.0,2023-12-18,58,unexplained,none
+Bab el-Mandeb Strait,2024-01-02,2024-02-21,51,26.0,12.9,-57.1,2024-02-12,666,Houthi Red Sea campaign,confirmed
+Suez Canal,2024-01-12,2024-02-21,41,24.0,14.0,-48.1,2024-02-01,412,Houthi Red Sea campaign,confirmed
+Panama Canal,2024-01-25,2024-01-29,5,10.0,7.1,-31.4,2024-01-27,15,Panama drought: slot cuts at their tightest,confirmed
+Bohai Strait,2024-02-21,2024-02-25,5,39.0,26.3,-37.7,2024-02-22,64,unexplained,none
+Bab el-Mandeb Strait,2024-06-02,2024-06-05,4,12.0,8.8,-27.4,2024-06-02,13,Houthi escalation (MV Tutor sunk 12 Jun 2024),likely
+Cape of Good Hope,2024-07-08,2024-07-11,4,20.0,14.2,-35.7,2024-07-10,23,unexplained,none
+Makassar Strait,2024-07-13,2024-07-18,6,5.0,3.5,-37.1,2024-07-16,9,unexplained,none
+Luzon Strait,2024-07-23,2024-07-28,6,31.0,20.8,-37.3,2024-07-26,61,Typhoon Gaemi,likely
+Luzon Strait,2024-08-15,2024-08-27,13,30.0,16.6,-59.1,2024-08-19,174,unexplained,none
+Strait of Hormuz,2024-08-19,2024-08-23,5,61.0,43.0,-30.8,2024-08-22,90,unexplained,none
+Luzon Strait,2024-09-30,2024-10-03,4,25.0,15.4,-44.0,2024-10-01,38,Typhoon Krathon,likely
+Strait of Hormuz,2024-11-18,2024-12-09,22,55.0,39.2,-30.6,2024-11-26,347,unexplained,none
+Strait of Hormuz,2025-10-12,2025-10-18,7,53.5,36.2,-35.1,2025-10-13,121,unexplained,none
+Taiwan Strait,2025-10-21,2025-10-27,7,55.0,35.8,-42.6,2025-10-24,134,unexplained,none
+Strait of Hormuz,2025-11-22,2025-12-08,17,49.0,31.4,-38.6,2025-11-29,299,unexplained,none
+Luzon Strait,2025-12-10,2025-12-18,9,22.0,12.4,-57.8,2025-12-14,86,unexplained,none
+Makassar Strait,2025-12-11,2025-12-21,11,5.0,2.7,-60.0,2025-12-15,25,unexplained,none
+Strait of Hormuz,2025-12-15,2025-12-26,12,41.0,27.2,-37.3,2025-12-21,166,unexplained,none
+Bosporus Strait,2026-01-03,2026-01-06,4,25.0,16.4,-40.0,2026-01-04,35,unexplained,none
+Cape of Good Hope,2026-02-05,2026-02-08,4,17.0,11.8,-30.7,2026-02-06,21,unexplained,none
+Bosporus Strait,2026-02-18,2026-02-22,5,23.0,15.7,-34.8,2026-02-21,37,unexplained,none
+Luzon Strait,2026-04-05,2026-04-08,4,22.0,15.5,-33.1,2026-04-07,26,unexplained,none
+Makassar Strait,2026-04-09,2026-04-16,8,5.0,3.4,-40.0,2026-04-10,12,unexplained,none
+Bohai Strait,2026-04-30,2026-05-08,9,38.0,27.1,-31.3,2026-05-03,98,unexplained,none
+Tsugaru Strait,2026-05-02,2026-05-08,7,14.0,9.3,-38.8,2026-05-05,33,unexplained,none
+Bab el-Mandeb Strait,2026-07-26,2026-08-09,15,13.0,8.4,-46.2,2026-08-06,70,Houthi blockade on Saudi tankers,confirmed
+Bosporus Strait,2026-07-28,2026-08-01,5,21.0,13.9,-38.8,2026-07-29,36,unexplained,none
+Bab el-Mandeb Strait,2026-08-11,2026-08-19,9,13.0,8.8,-40.7,2026-08-17,38,Houthi blockade on Saudi tankers,confirmed

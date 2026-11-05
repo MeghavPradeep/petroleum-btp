@@ -1,0 +1,11 @@
+# API server
+fastapi
+uvicorn
+
+# Data processing and analysis
+numpy
+pandas
+
+# Notebook/EDA support
+matplotlib
+ipython

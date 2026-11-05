@@ -1,0 +1,18 @@
+event,event_date,chokepoint,role,baseline_tankers_per_day,window_days,avg_tankers_per_day_in_window,pct_change_window,worst_7d_avg,worst_7d_pct,worst_7d_end_date,days_below_80pct_of_baseline,lost_tanker_transits,recovery_to_90pct_date,severity
+Ever Given grounds in Suez Canal (refloated 29 Mar),2021-03-23,Bab el-Mandeb Strait,spillover,19.2,14,15.2,-20.6,12.3,-35.9,2021-03-31,7,55,2021-04-05,moderate
+Ever Given grounds in Suez Canal (refloated 29 Mar),2021-03-23,Strait of Hormuz,spillover,42.2,14,52.4,24.2,42.3,0.3,2021-03-23,0,-143,2021-03-23,rerouting gain
+Ever Given grounds in Suez Canal (refloated 29 Mar),2021-03-23,Suez Canal,primary,16.6,14,12.4,-25.5,4.0,-75.9,2021-03-29,9,59,2021-04-03,extreme
+Russia invades Ukraine,2022-02-24,Bosporus Strait,primary,24.4,60,20.6,-15.8,12.0,-50.9,2022-04-06,16,232,2022-04-12,severe
+Russia invades Ukraine,2022-02-24,Kerch Strait,primary,5.5,60,4.6,-16.5,1.7,-69.1,2022-03-07,27,55,2022-03-26,severe
+Panama Canal drought: draft limits/slot cuts,2023-08-01,Panama Canal,primary,13.2,180,11.2,-14.7,6.9,-47.9,2024-01-27,70,349,2024-04-23,severe
+Houthi Red Sea campaign: majors pause Red Sea transits,2023-12-15,Bab el-Mandeb Strait,primary,27.0,120,14.1,-47.7,9.4,-65.1,2024-02-12,104,1546,not recovered by 2026-08-23,severe
+Houthi Red Sea campaign: majors pause Red Sea transits,2023-12-15,Cape of Good Hope,spillover,9.6,120,17.0,76.7,8.1,-15.5,2023-12-28,0,-887,2023-12-29,rerouting gain
+Houthi Red Sea campaign: majors pause Red Sea transits,2023-12-15,Suez Canal,primary,24.7,120,15.5,-37.2,11.4,-53.8,2024-02-01,97,1102,not recovered by 2026-08-23,severe
+Volgoneft-212/239 tankers wrecked in Kerch Strait storm,2024-12-15,Kerch Strait,primary,1.7,30,3.5,108.4,2.6,53.1,2024-12-28,0,-55,2024-12-28,rerouting gain
+Israel-Iran 12-day war,2025-06-13,Strait of Hormuz,primary,57.2,14,58.4,2.1,55.6,-2.8,2025-06-23,0,-17,2025-06-23,mild/none
+US/Israel strike Iran; IRGC declares Hormuz closed (2 Mar),2026-02-28,Cape of Good Hope,spillover,15.4,120,20.4,32.7,11.9,-23.0,2026-03-02,4,-604,2026-03-14,rerouting gain
+US/Israel strike Iran; IRGC declares Hormuz closed (2 Mar),2026-02-28,Strait of Hormuz,primary,34.9,120,2.8,-92.0,0.3,-99.2,2026-03-14,117,3853,not recovered by 2026-08-23,extreme
+Russia FSB suspends Kerch passage after drone strikes,2026-07-10,Kerch Strait,primary,2.5,30,0.1,-96.1,0.0,-100.0,2026-07-19,30,73,not recovered by 2026-08-23,extreme
+Houthis declare maritime blockade on Saudi tankers,2026-07-22,Bab el-Mandeb Strait,primary,13.6,30,9.0,-34.3,7.0,-48.7,2026-08-06,27,140,not recovered by 2026-08-23,severe
+Houthis declare maritime blockade on Saudi tankers,2026-07-22,Bosporus Strait,spillover,20.7,30,15.8,-23.8,12.9,-37.8,2026-07-29,20,147,2026-08-23,moderate
+Houthis declare maritime blockade on Saudi tankers,2026-07-22,Suez Canal,primary,15.6,30,15.7,0.9,14.4,-7.3,2026-08-01,0,-4,2026-08-01,mild/none

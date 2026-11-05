@@ -1,0 +1,24 @@
+chokepoint,date,before,after,pct_change,new_level_weeks,outcome,cause,q_value
+Malacca Strait,2021-11-08,65.4,81.6,24.8,250,persistent,no match in news CSVs,1.0307548331432751e-10
+Korea Strait,2025-10-20,64.1,54.3,-15.3,44,persistent,no match in news CSVs,0.0020839007975224657
+Dover Strait,2022-04-11,53.1,61.5,15.9,228,persistent,no match in news CSVs,1.2729197673864443e-10
+Taiwan Strait,2021-12-13,62.2,51.7,-17.0,245,persistent,no match in news CSVs,4.822851981539376e-10
+Strait of Hormuz,2020-06-08,42.0,53.0,26.1,278,returned to pre-break level after 278 wk,no match in news CSVs,5.2752793831340125e-05
+Strait of Hormuz,2025-10-06,53.0,42.1,-20.6,21,changed again after 21 wk,no match in news CSVs,0.0011650441067518654
+Strait of Hormuz,2026-03-02,42.1,2.7,-93.7,25,persistent,US/Israel strike Iran; IRGC declares Hormuz closed (2 Mar),0.004943772708384426
+Gibraltar Strait,2022-03-28,37.9,47.0,24.1,230,persistent,Russia sanctions reroute crude/products [added],1.0307548331432751e-10
+Bohai Strait,2019-11-25,28.2,37.5,33.1,352,persistent,no match in news CSVs,0.005350055946096967
+Yucatan Channel,2024-01-29,22.1,25.7,16.6,110,changed again after 110 wk,no match in news CSVs,3.622762152461011e-08
+Yucatan Channel,2026-03-09,25.7,30.9,20.1,24,persistent,no match in news CSVs,0.005350055946096967
+Suez Canal,2022-03-28,16.1,24.1,49.8,93,returned to pre-break level after 93 wk,"Russia sanctions reroute crude/products (Russia->Asia, ME/US->Europe) [added]",8.583727609042272e-09
+Suez Canal,2024-01-08,24.1,14.9,-38.3,137,persistent,Houthi Red Sea campaign,0.0019192646018299357
+Bab el-Mandeb Strait,2022-03-28,17.8,24.9,39.8,92,changed again after 92 wk,"Russia sanctions reroute crude/products (Russia->Asia, ME/US->Europe) [added]",6.66447320815999e-09
+Bab el-Mandeb Strait,2024-01-01,24.9,11.9,-52.3,138,persistent,Houthi Red Sea campaign,1.8216870387997446e-08
+Cape of Good Hope,2021-11-01,12.3,9.5,-22.4,113,changed again after 113 wk,no match in news CSVs,2.0407817906648385e-06
+Cape of Good Hope,2024-01-01,9.5,18.1,90.1,138,persistent,Houthi Red Sea campaign: majors pause Red Sea transits,5.677674243465074e-10
+Oresund Strait,2025-12-22,11.8,9.9,-16.3,35,persistent,no match in news CSVs,0.009271942122324708
+Kerch Strait,2021-11-08,12.6,5.9,-52.9,70,changed again after 70 wk,no match in news CSVs,1.0307548331432751e-10
+Kerch Strait,2023-03-13,5.9,1.2,-79.5,89,changed again after 89 wk,no match in news CSVs,8.225675612247279e-05
+Kerch Strait,2024-11-25,1.2,3.3,174.9,91,persistent,Volgoneft-212/239 tankers wrecked in Kerch Strait storm,0.0019421497847085527
+Mindoro Strait,2024-02-19,4.0,3.2,-20.0,131,persistent,no match in news CSVs,0.0007883211216663306
+Windward Passage,2022-09-05,2.3,1.8,-21.6,207,persistent,no match in news CSVs,3.0464449268088235e-07

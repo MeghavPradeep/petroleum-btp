@@ -1,0 +1,54 @@
+chokepoint,start,end,days,peak_day,peak_z,direction,peak_value,segment_level,pct_vs_level,cause
+Korea Strait,2019-09-20,2019-09-23,4,2019-09-23,8.3,up,144.4,64.1,125.4,no match in news CSVs
+Korea Strait,2019-10-02,2019-10-03,2,2019-10-02,-5.2,down,14.0,64.1,-78.1,no match in news CSVs
+Korea Strait,2020-09-01,2020-09-03,3,2020-09-02,-6.5,down,1.0,64.1,-98.4,Typhoons Maysak / Haishen [added]
+Korea Strait,2020-09-06,2020-09-06,1,2020-09-06,-6.4,down,2.1,64.1,-96.8,Typhoons Maysak / Haishen [added]
+Korea Strait,2021-09-15,2021-09-16,2,2021-09-16,-5.3,down,12.7,64.1,-80.1,no match in news CSVs
+Korea Strait,2022-09-04,2022-09-07,4,2022-09-05,-6.6,down,0.0,64.1,-100.0,Typhoon Hinnamnor [added]
+Korea Strait,2022-09-17,2022-09-20,4,2022-09-18,-5.6,down,10.3,64.1,-83.9,Typhoon Hinnamnor [added]
+Korea Strait,2023-08-08,2023-08-11,4,2023-08-09,-6.5,down,1.0,64.1,-98.4,Typhoon Khanun [added]
+Dover Strait,2019-04-30,2019-05-01,2,2019-04-30,-5.2,down,13.5,53.1,-74.6,no match in news CSVs
+Taiwan Strait,2020-01-27,2020-01-27,1,2020-01-27,5.0,up,114.0,62.2,83.2,no match in news CSVs
+Taiwan Strait,2023-07-26,2023-07-27,2,2023-07-27,-5.3,down,5.0,51.7,-90.3,Typhoon Doksuri [added]
+Taiwan Strait,2023-07-29,2023-07-29,1,2023-07-29,8.5,up,128.0,51.7,147.7,Typhoon Doksuri [added]
+Taiwan Strait,2023-08-31,2023-09-05,6,2023-09-05,6.3,up,108.0,51.7,109.0,no match in news CSVs
+Taiwan Strait,2023-10-04,2023-10-05,2,2023-10-05,-5.1,down,7.0,51.7,-86.5,no match in news CSVs
+Taiwan Strait,2024-07-24,2024-07-26,3,2024-07-25,-5.4,down,4.0,51.7,-92.3,Typhoon Gaemi [added]
+Taiwan Strait,2024-10-01,2024-10-05,5,2024-10-02,-5.6,down,2.0,51.7,-96.1,Typhoon Krathon [added]
+Taiwan Strait,2025-07-05,2025-07-06,2,2025-07-06,-5.2,down,6.0,51.7,-88.4,no match in news CSVs
+Taiwan Strait,2025-11-10,2025-11-11,2,2025-11-11,-5.1,down,7.0,51.7,-86.5,no match in news CSVs
+Strait of Hormuz,2026-04-18,2026-04-18,1,2026-04-18,5.8,up,11.3,2.7,323.6,no match in news CSVs
+Strait of Hormuz,2026-04-29,2026-04-29,1,2026-04-29,12.2,up,21.7,2.7,712.0,no match in news CSVs
+Strait of Hormuz,2026-06-20,2026-06-20,1,2026-06-20,5.4,up,10.6,2.7,296.1,no match in news CSVs
+Strait of Hormuz,2026-06-22,2026-07-08,17,2026-06-25,10.2,up,18.5,2.7,593.2,no match in news CSVs
+Bohai Strait,2024-09-23,2024-09-26,4,2024-09-25,9.3,up,107.0,37.5,185.1,no match in news CSVs
+Cape of Good Hope,2020-01-27,2020-02-02,7,2020-01-27,13.4,up,59.0,12.3,381.0,no match in news CSVs
+Cape of Good Hope,2024-07-11,2024-07-12,2,2024-07-12,6.0,up,49.0,18.1,170.8,no match in news CSVs
+Panama Canal,2020-01-25,2020-02-02,9,2020-01-31,6.7,up,36.1,12.6,187.0,no match in news CSVs
+Panama Canal,2026-07-12,2026-07-13,2,2026-07-13,6.5,up,35.5,12.6,182.1,no match in news CSVs
+Tsugaru Strait,2019-01-25,2019-01-25,1,2019-01-25,5.7,up,37.9,12.3,208.4,no match in news CSVs
+Tsugaru Strait,2025-02-15,2025-02-15,1,2025-02-15,5.8,up,38.4,12.3,213.2,no match in news CSVs
+Tsugaru Strait,2026-01-15,2026-01-16,2,2026-01-15,5.4,up,36.4,12.3,196.6,no match in news CSVs
+Kerch Strait,2022-05-12,2022-05-12,1,2022-05-12,6.5,up,26.6,5.9,347.8,no match in news CSVs
+Kerch Strait,2023-03-17,2023-03-17,1,2023-03-17,6.3,up,7.0,1.2,472.9,no match in news CSVs
+Kerch Strait,2023-03-21,2023-03-23,3,2023-03-21,7.7,up,8.5,1.2,599.8,no match in news CSVs
+Kerch Strait,2023-03-26,2023-03-29,4,2023-03-26,6.6,up,7.3,1.2,503.3,no match in news CSVs
+Kerch Strait,2023-04-18,2023-04-19,2,2023-04-18,5.8,up,6.4,1.2,424.8,no match in news CSVs
+Kerch Strait,2023-04-21,2023-04-21,1,2023-04-21,7.2,up,8.0,1.2,554.7,no match in news CSVs
+Kerch Strait,2023-04-23,2023-04-24,2,2023-04-23,6.6,up,7.3,1.2,503.3,no match in news CSVs
+Kerch Strait,2023-04-27,2023-04-28,2,2023-04-27,8.6,up,9.5,1.2,681.6,no match in news CSVs
+Kerch Strait,2023-05-02,2023-05-06,5,2023-05-06,5.5,up,6.0,1.2,394.8,no match in news CSVs
+Kerch Strait,2023-05-08,2023-05-08,1,2023-05-08,5.6,up,6.2,1.2,408.7,no match in news CSVs
+Kerch Strait,2023-05-11,2023-05-16,6,2023-05-15,5.6,up,6.2,1.2,408.7,no match in news CSVs
+Kerch Strait,2023-07-03,2023-07-04,2,2023-07-03,6.5,up,7.2,1.2,493.5,no match in news CSVs
+Kerch Strait,2023-10-23,2023-10-23,1,2023-10-23,5.6,up,6.2,1.2,408.7,no match in news CSVs
+Kerch Strait,2023-12-21,2023-12-21,1,2023-12-21,6.0,up,6.6,1.2,447.1,no match in news CSVs
+Kerch Strait,2024-03-10,2024-03-13,4,2024-03-12,9.6,up,10.6,1.2,774.7,no match in news CSVs
+Kerch Strait,2024-03-17,2024-03-19,3,2024-03-18,10.3,up,11.3,1.2,832.6,no match in news CSVs
+Kerch Strait,2024-03-25,2024-03-28,4,2024-03-28,6.9,up,7.6,1.2,525.3,no match in news CSVs
+Kerch Strait,2024-04-04,2024-04-09,6,2024-04-09,5.8,up,6.4,1.2,424.8,no match in news CSVs
+Kerch Strait,2024-04-17,2024-04-19,3,2024-04-18,5.2,up,5.7,1.2,369.0,no match in news CSVs
+Kerch Strait,2024-04-21,2024-04-22,2,2024-04-22,11.2,up,12.4,1.2,917.4,no match in news CSVs
+Kerch Strait,2024-04-24,2024-04-27,4,2024-04-25,5.2,up,5.7,1.2,369.0,no match in news CSVs
+Kerch Strait,2024-11-22,2024-11-23,2,2024-11-22,6.3,up,7.0,1.2,472.9,no match in news CSVs
+Kerch Strait,2025-11-21,2025-11-21,1,2025-11-21,6.9,up,22.9,3.3,584.8,no match in news CSVs
