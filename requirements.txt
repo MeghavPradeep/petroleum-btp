@@ -5,7 +5,15 @@ uvicorn
 # Data processing and analysis
 numpy
 pandas
+xlrd  # reads the EIA .xls spot-price files
+scipy
+statsmodels  # unit roots, Johansen, VECM, Granger
+arch  # ADF / Phillips–Perron / KPSS
 
 # Notebook/EDA support
 matplotlib
 ipython
+yfinance  # gold prices (GC=F) for scripts/download_gold.py
+openpyxl  # GSCPI .xlsx
+nbclient  # executes the transmission notebooks
+ipykernel

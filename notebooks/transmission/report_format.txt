@@ -1,0 +1,15 @@
+1. Introduction
+	- Motivation behind the project
+2. Literature review
+	- Review papers discussing the conflicts happening
+	- Shipping route disruption, papers that we studied in the first
+	- Anwesha ma'am's paper
+3. Research Objective
+	- Identifying tanker chokepoint disruptions
+	- Identifying the impact of disruption on the economy, stock market indices, gold, CPI
+	- This is a cross-country analysis
+4. Data
+	- Include sources
+5. Descriptive analysis
+	- Statistical tests
+	- Keep points found from the mean shift charts, statistical tests in relation b/w oil and economy

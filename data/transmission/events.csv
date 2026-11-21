@@ -1,0 +1,20 @@
+id,short,name,news,traffic,type,channel,chokepoints,role,source,news_to_traffic_days
+ever_given_2021,Ever Given,Ever Given blocks the Suez Canal,2021-03-23,2021-03-23,spike,both,Suez,event,tanker_disruption_events.csv / tanker_disruption_findings.csv,0.0
+russia_2022,Russia,Russia invades Ukraine; sanctions reroute oil,2022-02-24,2022-03-28,shift,tanker,"Suez, Bab el-Mandeb",event,tanker_disruption_events.csv / tanker_disruption_findings.csv,32.0
+red_sea_2023,Red Sea,Houthi campaign; carriers pause Red Sea transits,2023-12-15,2024-01-01,shift,both,"Bab el-Mandeb, Suez, Cape",event,tanker_disruption_events.csv / tanker_disruption_findings.csv,17.0
+iran_war_2025,12-day war,Israel–Iran 12-day war (no rerouting),2025-06-13,,risk-only,tanker,Hormuz,event,tanker_disruption_events.csv / tanker_disruption_findings.csv,
+hormuz_2026,Hormuz,US/Israel strike Iran; Hormuz closed,2026-02-28,2026-03-02,shift,tanker,Hormuz,event,tanker_disruption_events.csv / tanker_disruption_findings.csv,2.0
+saudi_blockade_2026,Saudi blockade,Houthis declare blockade on Saudi tankers,2026-07-22,2026-07-22,shift,tanker,Bab el-Mandeb,event,tanker_disruption_events.csv / tanker_disruption_findings.csv,0.0
+container_malacca_202111,Malacca Nov 21,Container break at Malacca Strait (42%),2021-11-08,2021-11-08,shift,container,Malacca Strait,container_break,CUSUM on n_container (this notebook),0.0
+container_suez_202112,Suez Dec 21,Container break at Suez Canal (16%),2021-12-06,2021-12-06,shift,container,Suez Canal,container_break,CUSUM on n_container (this notebook),0.0
+container_suez_202312,Suez Dec 23,Container break at Suez Canal (-53%),2023-12-18,2023-12-18,shift,container,Suez Canal,container_break,CUSUM on n_container (this notebook),0.0
+container_bab_202312,Bab Dec 23,Container break at Bab el-Mandeb Strait (-71%),2023-12-18,2023-12-18,shift,container,Bab el-Mandeb Strait,container_break,CUSUM on n_container (this notebook),0.0
+container_cape_202312,Cape Dec 23,Container break at Cape of Good Hope (254%),2023-12-25,2023-12-25,shift,container,Cape of Good Hope,container_break,CUSUM on n_container (this notebook),0.0
+container_bab_202410,Bab Oct 24,Container break at Bab el-Mandeb Strait (38%),2024-10-07,2024-10-07,shift,container,Bab el-Mandeb Strait,container_break,CUSUM on n_container (this notebook),0.0
+container_bab_202508,Bab Aug 25,Container break at Bab el-Mandeb Strait (-16%),2025-08-18,2025-08-18,shift,container,Bab el-Mandeb Strait,container_break,CUSUM on n_container (this notebook),0.0
+placebo_korea_20200901,typhoon Sep 20,Typhoons Maysak / Haishen,2020-09-01,2020-09-01,spike,none,Korea Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0
+placebo_korea_20220904,typhoon Sep 22,Typhoon Hinnamnor,2022-09-04,2022-09-04,spike,none,Korea Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0
+placebo_taiwan_20230726,typhoon Jul 23,Typhoon Doksuri,2023-07-26,2023-07-26,spike,none,Taiwan Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0
+placebo_korea_20230808,typhoon Aug 23,Typhoon Khanun,2023-08-08,2023-08-08,spike,none,Korea Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0
+placebo_taiwan_20240724,typhoon Jul 24,Typhoon Gaemi,2024-07-24,2024-07-24,spike,none,Taiwan Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0
+placebo_taiwan_20241001,typhoon Oct 24,Typhoon Krathon,2024-10-01,2024-10-01,spike,none,Taiwan Strait,placebo,tanker_disruption_findings.csv (typhoon spikes),0.0

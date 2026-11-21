@@ -1,0 +1,7 @@
+short,Brent,WTI,OPEC,Brent_WTI,OPEC_Brent,Gold,SP500,BrentINR,INRUSD,NIFTY,SENSEX,CPI
+Ever Given,,,,,level shift,,,,jump (t),,,
+Russia,jump (t) + vol,jump (t) + vol,jump (t) + vol,level shift + vol,volatility,volatility,volatility,jump (t) + vol,jump (t) + vol,jump (t),jump (t),
+Red Sea,,,,mixed,level shift,,,,,,,
+12-day war,jump (t),jump (t),jump (t),,level shift,,,jump (t),,,,n/a
+Hormuz,jump + vol,jump + vol,jump + vol,jump + vol,jump + vol,opposite,jump (t) + vol,jump + vol,volatility,jump + vol,jump + vol,n/a
+Saudi blockade,,,,level shift + vol,level shift,,,,,,,n/a

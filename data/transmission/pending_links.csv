@@ -1,0 +1,6 @@
+link,hypothesis,file needed,source,status
+T3,Brent (INR) → WPI fuel & power,WPI_fuel.csv,https://eaindustry.nic.in/,missing — not tested
+T3b,Brent (INR) → CPI fuel & light,CPI_india.csv,https://cpi.mospi.gov.in/,missing — not tested
+T4,Brent (INR) → 91-day T-bill,FBIL_tbill91.csv,https://www.fbil.org.in/,missing — not tested
+C1,Container disruption → non-fuel daily prices,doca_retail/,https://fcainfoweb.nic.in/,missing — not tested
+C2,Non-fuel prices → 91-day T-bill,doca_retail/ + FBIL_tbill91.csv,see above,missing — not tested
