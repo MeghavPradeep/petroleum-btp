@@ -1,2 +1,4 @@
 __pycache__/
 *:Zone.Identifier
+.env
+data/portwatch_ports_global (1).csv
