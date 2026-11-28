@@ -1,6 +1,6 @@
 # How to Structure Your BTP Report: An Advisor's Guide
 
-This guide describes the structure, section order and writing pattern of a well-organised B.Tech Project (BTP) report (about 25 pages). It is written for an **interim (half-way) report** of an empirical, data-driven project: the analysis is under way, descriptive and preliminary findings exist, and the full study is still to come. For each section it states **what it is for**, **what to include**, and **how to write it**.
+This guide describes the structure, section order and writing pattern of a well-organised B.Tech Project (BTP) report (about 25 pages). It is written for a half-way report of an empirical, data-driven project. **The report itself never says that it is interim or that the project is incomplete:** do not use "interim", "so far", "to date", "at this stage", "next phase" or "planned" about the study. For each section it states **what it is for**, **what to include**, and **how to write it**.
 
 > Sections marked **[To discuss]** contain my suggestions. We will settle them in the coming chat.
 
@@ -24,8 +24,8 @@ This guide describes the structure, section order and writing pattern of a well-
 |              | Ch. 4 Prerequisites for the Methodology   | 7                      | ~3 pages       |
 |              | Ch. 5 Data                                | 10                     | ~3–4 pages     |
 |              | Ch. 6 Methodology                         | 13                     | ~3 pages       |
-|              | Ch. 7 Results to Date                     | 16                     | ~7–8 pages     |
-|              | Ch. 8 Interim Conclusions                 | 23                     | ~½ page        |
+|              | Ch. 7 Results                             | 16                     | ~7–8 pages     |
+|              | Ch. 8 Conclusions                         | 23                     | ~½ page        |
 |              | Ch. 9 Future Work                         | 24                     | ~1–2 pages     |
 | Back matter  | References                                |                        | 1–2 pages      |
 |              | Appendices A, B, C                        |                        | 2–3 pages      |
@@ -34,7 +34,7 @@ This guide describes the structure, section order and writing pattern of a well-
 **Pagination rule:** front matter uses lowercase Roman numerals (ii, iii, …); the main body restarts at Arabic 1 from Chapter 1.
 
 **The storyline the structure follows:**
-*Why this matters → what is already known → the gap → what we ask → the concepts needed to follow our methods → the data → what we did to the data → what we have found so far → what remains → what we will do next.*
+*Why this matters → what is already known → the gap → what we ask → the concepts needed to follow our methods → the data → what we did to the data → what we found → what the limits are → what could be studied next.*
 
 Each chapter answers exactly one of those questions. Keep it that way. Note that the gap is **not** stated in the introduction: it is *identified from the literature review*, at its end, and the research questions then respond to it.
 
@@ -88,7 +88,7 @@ Each chapter answers exactly one of those questions. Keep it that way. Note that
 
 1. **Problem and gap** (1–2 sentences): why the topic matters and what the literature leaves open.
 2. **Method** (2–3 sentences): name the data, how disruptions are identified, the families of tests used and how false alarms are controlled.
-3. **Overall result and next step** (2–3 sentences): the main finding so far, stated in words, with its limit, and the research planned next. Include a null result if it is the main message. No statements about unfinished tasks or unavailable data.
+3. **Overall result and next step** (2–3 sentences): the main finding, stated in words, with its limit, and the natural extension of the study. Include a null result if it is the main message. No statements about unfinished tasks or unavailable data.
 4. **Keywords:** 6–8 terms separated by semicolons.
 
 **Rules:**
@@ -239,7 +239,7 @@ Suggested themes for this project, from broad to narrow. We can merge or drop so
 
 ### 3.3 Scope and contribution (short)
 
-- One short paragraph on scope: the current study covers one country (India), with global benchmarks as reference; the cross-country panel is the next phase (Chapter 9).
+- One short paragraph on scope: the current study covers one country (India), with global benchmarks as reference; the cross-country panel is an extension (Chapter 9).
 - Then a lettered list (a)–(d) of specific contributions, each with a section pointer, e.g. "(Section 6.4)". Be modest and specific, and separate what you built from what others produced (data and methods adopted from earlier studies).
 
 ---
@@ -344,7 +344,7 @@ If any data was compiled by hand (such as a catalogue of events), describe it he
 | Seasonality adjustment rules | Chapter 6 (preprocessing) |
 | Calendar and time-zone alignment | Chapter 6 (look-ahead control) |
 | Disruption index, rerouting share (constructed measures) | Chapter 6 |
-| Descriptive statistics (mean, SD, skew, kurtosis) | Chapter 7 (results to date) |
+| Descriptive statistics (mean, SD, skew, kurtosis) | Chapter 7 (results) |
 
 **Style rules:** short subsections, one dataset each; source tables with exact series codes and URLs; no results or interpretation.
 
@@ -407,11 +407,11 @@ One subsection per research question or test family, each with the same layout: 
 
 ---
 
-## 8. Chapter 7 — Results to Date
+## 8. Chapter 7 — Results
 
-**Purpose:** Report what has actually been found so far, and nothing else. This is an interim report: the research is not complete, so this chapter is the one most at risk of over-claiming. Treat it as a ledger of evidence.
+**Purpose:** Report what has actually been found so far, and nothing else. This chapter is the one most at risk of over-claiming. Treat it as a ledger of evidence.
 
-### Ground rules for an interim results chapter
+### Ground rules for the results chapter
 
 1. **Report only what has been computed.** If a test has not been run, it does not appear in this chapter. Report every computed result that bears on a hypothesis, including those that are not significant: no cell should read "not reported".
 2. **Every claim is backed by a table or figure**, and every table or figure is discussed. No number appears in the text alone.
@@ -432,8 +432,8 @@ One subsection per research question or test family, each with the same layout: 
 | 7.4 Event-by-event reactions (RQ2, RQ3) | Did markets react at identified events? | CAR table, event × series heat-map, summary of where evidence concentrates; comparison with ordinary dates |
 | 7.5 Shifts in level, volatility and correlation | Did the *nature* of the relationships change? | Tables and figures for each type of shift; timing relative to events |
 | 7.6 Other outcomes (for example, consumer prices) | Is there a response in slower-moving outcomes? | Consumer prices by group (headline, fuel and light, transport, core): causality table; shift tests with their calibration. State the sample period and the events covered |
-| 7.7 Summary of findings so far | What has been found, and what has not? | **Evidence ledger**: a table with one row per hypothesis: expected sign · observed result · status label (from rule 7) · supporting table or figure. Then a short numbered list of the main findings |
-| 7.8 Limitations at this stage | How far can the findings be trusted? | Numbered list, each with a bold label and 1–3 sentences: number of events, confounding events, proxies used, test power in short samples, rule changes, geographic coverage |
+| 7.7 Summary of findings | What has been found, and what has not? | **Evidence ledger**: a table with one row per hypothesis: expected sign · observed result · status label (from rule 7) · supporting table or figure. Then a short numbered list of the main findings |
+| 7.8 Limitations | How far can the findings be trusted? | Numbered list, each with a bold label and 1–3 sentences: number of events, confounding events, proxies used, test power in short samples, rule changes, geographic coverage |
 
 ### The four beats for every results section
 
@@ -473,9 +473,9 @@ One subsection per research question or test family, each with the same layout: 
 
 ---
 
-## 9. Chapter 8 — Interim Conclusions
+## 9. Chapter 8 — Conclusions
 
-**Purpose:** Close this phase in about half a page.
+**Purpose:** Close the study in about half a page.
 
 - A numbered list, one conclusion per item, each restating a finding **with its key number** and tied to a research question (answer every research question, within the stated scope).
 - Include the honest limits (what is established, what is suggestive, what is unknown).
@@ -486,7 +486,7 @@ One subsection per research question or test family, each with the same layout: 
 
 ## 10. Chapter 9 — Future Work
 
-**Purpose:** Set out the research programme that follows from the findings, written as a research plan and not as a task list. The main step planned is the extension from a single country (India) to a **panel of several countries**.
+**Purpose:** Set out the research programme that follows from the findings, written as a research plan and not as a task list. The main extension is from a single country (India) to a **panel of several countries**.
 
 ### 9.1 Extensions of the current study **[To discuss]**
 
@@ -606,7 +606,7 @@ The report is written in two styles at once. **Expository academic style** gover
 | Data | Technical | Tables, series codes, URLs; short descriptive paragraphs |
 | Methodology | Technical | Imperative steps, numbered lists, parameter tables, flow diagram |
 | Results | Both | Technical layout (tables, bold lead-ins) with expository wording of every finding (hedged, no causal claims) |
-| Interim conclusions, Future work | Both | Numbered items; hedged statements; no new results |
+| Conclusions, Future work | Both | Numbered items; hedged statements; no new results |
 
 **Rule when the two conflict:** keep the technical structure (short sentences, lists, tables) and the academic wording (objective subject, hedged verb). For example, "The CUSUM test detects 23 mean shifts (q < 0.01)" is active, concise and objective. "The data suggest that the rupee weakened after the event" is hedged and objective, and still short.
 
@@ -614,7 +614,7 @@ The report is written in two styles at once. **Expository academic style** gover
 
 Copy this block into the prompt when using an AI tool to draft or edit any section:
 
-> Write in two combined styles. First, expository academic style: objective, third-person prose; no first person, no persuasion, no personal opinion; use hedged language that matches the strength of the evidence ("the data suggest", "is consistent with", "is associated with"), and never "proves" or "clearly shows"; do not use causal wording for statistical associations. Second, technical report style: concise active-voice sentences with an impersonal subject (the test, the analysis, the study); imperative statements for procedures; scannable formatting with tables, numbered lists and descriptive subheadings; lead with the finding; give exact numbers and units; remove filler and value words. Report only results that have been computed, and label null and unexpected results as clearly as significant ones. The report has a single author: never mention a project team or partner. Write no project-status notes (missing data, pending sections, download problems, "not reported"). Use log returns in all tests, and report every return value as a percentage, 100 × (e^x − 1). Write the abstract as a short overview that names the method and contains no numbers. Report oil prices in US dollars only. Write research questions, not objectives. State a null and an alternative hypothesis for every test. Do not include a literature matrix or any typhoon or placebo comparison.
+> Write in two combined styles. First, expository academic style: objective, third-person prose; no first person, no persuasion, no personal opinion; use hedged language that matches the strength of the evidence ("the data suggest", "is consistent with", "is associated with"), and never "proves" or "clearly shows"; do not use causal wording for statistical associations. Second, technical report style: concise active-voice sentences with an impersonal subject (the test, the analysis, the study); imperative statements for procedures; scannable formatting with tables, numbered lists and descriptive subheadings; lead with the finding; give exact numbers and units; remove filler and value words. Report only results that have been computed, and label null and unexpected results as clearly as significant ones. The report has a single author: never mention a project team or partner. Write no project-status notes (missing data, pending sections, download problems, "not reported"), and never call the report interim or the project incomplete. Use log returns in all tests, and report every return value as a percentage, 100 × (e^x − 1). Write the abstract as a short overview that names the method and contains no numbers. Report oil prices in US dollars only. Write research questions, not objectives. State a null and an alternative hypothesis for every test. Do not include a literature matrix or any typhoon or placebo comparison.
 
 ---
 
@@ -630,7 +630,7 @@ Copy this block into the prompt when using an AI tool to draft or edit any secti
 8. **Emphasis:** bold only for first-time key terms, list lead-ins and significant values in tables; italics for variable names and cautions.
 9. **Visual style:** clean tables with horizontal rules, a consistent colour palette, figures with informative titles and captions that can be read standalone.
 10. **Separation of roles:** Data says what it is, Methodology says what was done, Results says what was found, Future Work says what is next. Do not mix them.
-11. **Consistency check before submission:** numbers in Results = Interim Conclusions, and the Abstract contains none; every symbol and abbreviation used is defined; every reference is cited; every table and figure is referred to; every research question is answered within the stated scope.
+11. **Consistency check before submission:** numbers in Results = Conclusions, and the Abstract contains none; every symbol and abbreviation used is defined; every reference is cited; every table and figure is referred to; every research question is answered within the stated scope.
 
 ---
 
@@ -640,6 +640,7 @@ An academic report states what the study does and finds. It does not describe th
 
 | Do not write | Do instead |
 | --- | --- |
+| "This interim report", "results to date", "the next phase" | "This report", "results", "an extension" |
 | "These events cannot yet be tested." | State the sample period the test covers |
 | "Several series are still missing." | Leave it out; keep the data list in working notes |
 | "This section is pending." | Leave the section out until it is written |
@@ -659,8 +660,8 @@ Scientific limitations (few events, confounding, proxies, coverage, rule changes
 - [ ] Ch. 4 Prerequisites: stationarity, cointegration, causality, event studies, shift tests, multiple testing, robust inference, panel preview, reading-guide table with null and alternative hypotheses
 - [ ] Ch. 5 Data: overview → one subsection per dataset (source, series code, URL, frequency, coverage) → compiled data and event catalogue → provenance → data-quality issues
 - [ ] Ch. 6 Methodology: pipeline → preprocessing → timing and look-ahead control → constructed measures → event definition → analysis by research question → significance rules and robustness → implementation
-- [ ] Ch. 7 Results to date: descriptive statistics → identified disruptions → whole-sample relations → event reactions → shifts → other outcomes → evidence ledger → limitations (only what has been computed)
-- [ ] Ch. 8 Interim conclusions: numbered, tied to research questions, no new results
+- [ ] Ch. 7 Results: descriptive statistics → identified disruptions → whole-sample relations → event reactions → shifts → other outcomes → evidence ledger → limitations (only what has been computed)
+- [ ] Ch. 8 Conclusions: numbered, tied to research questions, no new results
 - [ ] Oil prices in US dollars only; no typhoon or placebo comparison anywhere
 - [ ] Ch. 9 Future work: extensions of the current study → cross-country panel regression plan → longer-term directions
 - [ ] No project-status notes anywhere (missing data, pending sections, download problems, "not reported")
