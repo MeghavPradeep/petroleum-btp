@@ -1,4 +1,13 @@
 __pycache__/
-*:Zone.Identifier
+*Zone.Identifier
 .env
+.venv/
 data/portwatch_ports_global (1).csv
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz

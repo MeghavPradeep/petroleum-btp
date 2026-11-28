@@ -1,31 +1,49 @@
-# Crude petroleum trade network
+# Maritime chokepoint disruptions, oil prices and the economy
 
-This app displays an observed country-to-country network of monthly crude petroleum trade (UN Comtrade HS 2709). Edge weights are reported trade values in USD. Exporter-reported exports and importer-reported mirror imports are reconciled for each month and directed country pair by taking the larger value; monthly values are then summed over the selected window.
+B.Tech project, interim report. It detects disruptions in daily vessel counts at global chokepoints
+and tests whether oil benchmarks, financial markets, the rupee, port imports and Indian consumer
+prices moved when they occurred.
 
-## Data
+Report: [`reports/transmission_report_v4/BTP_report_meghav.pdf`](reports/transmission_report_v4/BTP_report_meghav.pdf).
+Where every table, figure and number comes from:
+[`reports/transmission_report_v4/SOURCES.md`](reports/transmission_report_v4/SOURCES.md).
 
-Download the latest 60 months of bilateral HS 2709 data from UN Comtrade:
+## Layout
 
-```sh
-COMTRADE_API_KEY=your_key .venv/bin/python scripts/download_comtrade.py
-```
-
-The script writes `data/raw/comtrade_hs2709_monthly.csv`. Obtain a free API key through the [UN Comtrade API](https://uncomtrade.org/docs/un-comtrade-api/). The source CSV is not included because it requires an API key and has not been downloaded in this workspace. The latest month can differ by reporter; the UI reports the months with data and reporter coverage.
+| Path | Content |
+| --- | --- |
+| `data/` | Raw data; `data/transmission/` holds cleaned panels and saved results |
+| `econ/` | Break detection, test functions and plot style |
+| `notebooks/` | Tanker shift detection, data cleaning, constructed measures, whole-sample tests |
+| `scripts/` | Downloads, event and monthly tests, report figures and tables |
+| `reports/transmission_report_v4/` | LaTeX source, figures, table rows and PDF |
+| `tests/` | Checks for `econ/` |
+| `references/` | Two cited review papers |
+| `BTP_Report_Structure_Guide.md` | The structure the report follows |
 
 ## Run
 
+Install the packages in `requirements.txt` (Python 3.12). `data/portwatch_ports_global (1).csv`
+is not in git because of its size; download it from the IMF PortWatch Ports dataset before running
+notebook 02 or `notebooks/tanker_eda.ipynb`.
+
+The saved results are in the repository, so the figures and tables can be rebuilt directly:
+
 ```sh
-.venv/bin/python run_server.py
+python scripts/make_report_figures.py
 ```
 
-Open http://127.0.0.1:8000/. The lookback slider selects 1–60 months ending at the latest month in the local extract. The graph uses reported bilateral flows directly; it does not infer links from national totals. CSV downloads use the same selected window and include source provenance.
+To rerun the analysis, run from the repository root in this order:
 
-## API
+1. `notebooks/tanker_eda.ipynb`, then `python scripts/build_disruption_findings.py`
+2. `notebooks/transmission/` 01, 02, 03 and 05
+3. `python scripts/run_extra_tests.py`
+4. `python scripts/rerun_granger.py`
+5. `python scripts/rerun_event_tests.py` (more than 10 minutes)
+6. `python scripts/rerun_other_tests.py`, then `python scripts/rerun_other_tests.py coint`
+7. `python scripts/run_extra_tests.py monthly`
+8. `python scripts/make_report_figures.py`
 
-- `GET /api/methods?product=country_hs2709`
-- `GET /api/network/comtrade_observed?lookback_months=12`
-- `GET /api/network/comtrade_observed/edges.csv?lookback_months=12`
+Tests: `python -m unittest tests.test_econ`
 
-The network response metadata includes actual start and end months, months with data, reporter and country counts, weight units, and the reconciliation rule. The browser displays up to 1,800 highest-value edges; CSV includes all edges.
-
-Run checks with `.venv/bin/python -m unittest discover -s tests -v`.
+Compile the report inside its folder: `latexmk -pdf main.tex`

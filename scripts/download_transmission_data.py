@@ -7,18 +7,9 @@ Fetched automatically (accessed 2026-11-12):
                           https://www.newyorkfed.org/research/policy/gscpi
   data/CPI_India_IMF.csv  IMF CPI database via DBnomics, India all-items CPI, monthly
                           (series IMF/CPI/M.IN.PCPI_IX; ends 2025-07 at access date).
+                          Notebook 01 reads it; the report's CPI results use the RBI workbook.
 
-Manual downloads (sites need a CAPTCHA or block scripted access); notebooks skip these sections
-until the file exists:
-  data/FBIL_tbill91.csv   FBIL T-bill benchmark history, 91-day tenor. Columns: date, yield
-                          https://www.fbil.org.in/  (Benchmarks > Money Market > T-Bills)
-  data/doca_retail/*.csv  Dept of Consumer Affairs daily retail prices, all-India average.
-                          Columns: date, commodity, price   https://fcainfoweb.nic.in/
-  data/CPI_india.csv      MOSPI CPI Combined: date, general, fuel_light, transport_comm
-                          https://cpi.mospi.gov.in/
-  data/WPI_fuel.csv       OEA WPI fuel & power group: date, wpi_fuel   https://eaindustry.nic.in/
-
-Usage: .venv/bin/python scripts/download_transmission_data.py
+Usage: python scripts/download_transmission_data.py
 """
 from pathlib import Path
 import pandas as pd

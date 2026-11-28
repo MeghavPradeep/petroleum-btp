@@ -1,0 +1,3 @@
+event_set,events,outcome_breaks,observed,null_mean,p,q
+"seven events, news dates",7,6,1,1.023,0.65003499650035,0.65003499650035
+"seven events, traffic dates",7,6,2,1.0061,0.2578742125787421,0.5157484251574842

@@ -1,0 +1,57 @@
+short,side,link,n,p,q
+Ever Given,before,D_tanker -> Brent,120,0.8738060124427999,0.8738060124427999
+Ever Given,before,D_tanker -> Brent_WTI,120,0.0838131004881462,0.3352524019525848
+Ever Given,before,Brent -> INRUSD,120,0.013369734882327924,0.10695787905862339
+Ever Given,before,Brent -> NIFTY,120,0.46363717698270357,0.7418194831723257
+Ever Given,after,D_tanker -> Brent,120,0.7189436077060208,0.8738060124427999
+Ever Given,after,D_tanker -> Brent_WTI,120,0.20045391995892448,0.41548569141004643
+Ever Given,after,Brent -> INRUSD,120,0.20774284570502322,0.41548569141004643
+Ever Given,after,Brent -> NIFTY,120,0.7823053550141565,0.8738060124427999
+Russia,before,D_tanker -> Brent,120,0.34187274488227803,0.7903580886449287
+Russia,before,D_tanker -> Brent_WTI,120,0.10587218798089079,0.7903580886449287
+Russia,before,Brent -> INRUSD,120,0.9503427051862826,0.9503427051862826
+Russia,before,Brent -> NIFTY,120,0.7587887422871133,0.9502693054611073
+Russia,after,D_tanker -> Brent,120,0.6864011704682292,0.9502693054611073
+Russia,after,D_tanker -> Brent_WTI,120,0.831485642278469,0.9502693054611073
+Russia,after,Brent -> INRUSD,120,0.2798560867682932,0.7903580886449287
+Russia,after,Brent -> NIFTY,120,0.39517904432246437,0.7903580886449287
+Red Sea,before,D_tanker -> Brent,120,0.307870256869079,0.6735387317152811
+Red Sea,before,D_tanker -> Brent_WTI,120,0.44670058980636435,0.714720943690183
+Red Sea,before,Brent -> INRUSD,120,0.714324462694988,0.8163708145085576
+Red Sea,before,Brent -> NIFTY,120,0.0483085980818509,0.1932343923274036
+Red Sea,after,D_tanker -> Brent,120,0.33676936585764056,0.6735387317152811
+Red Sea,after,D_tanker -> Brent_WTI,120,0.03750447790952121,0.1932343923274036
+Red Sea,after,Brent -> INRUSD,120,0.7124859925843282,0.8163708145085576
+Red Sea,after,Brent -> NIFTY,120,0.8341825129896708,0.8341825129896708
+Hormuz closure,before,D_tanker -> Brent,120,0.24207505238439744,0.5049920339124053
+Hormuz closure,before,D_tanker -> Brent_WTI,120,0.23117264478122168,0.5049920339124053
+Hormuz closure,before,Brent -> INRUSD,120,0.7486703950707057,0.8501813528388694
+Hormuz closure,before,Brent -> NIFTY,120,0.25249601695620266,0.5049920339124053
+Hormuz closure,after,D_tanker -> Brent,117,0.8501813528388694,0.8501813528388694
+Hormuz closure,after,D_tanker -> Brent_WTI,117,0.03902374732444935,0.3121899785955948
+Hormuz closure,after,Brent -> INRUSD,117,0.6432421807433449,0.8501813528388694
+Hormuz closure,after,Brent -> NIFTY,117,0.32951489007877555,0.5272238241260409
+Hormuz reopening,before,D_tanker -> Brent,120,0.5325816104010882,0.5325816104010882
+Hormuz reopening,before,D_tanker -> Brent_WTI,120,0.012344052583942495,0.04937621033576998
+Hormuz reopening,before,Brent -> INRUSD,120,0.4159810353748912,0.5325816104010882
+Hormuz reopening,before,Brent -> NIFTY,120,0.42726763241486415,0.5325816104010882
+Hormuz reopening,after,D_tanker -> Brent,49,,
+Hormuz reopening,after,D_tanker -> Brent_WTI,49,,
+Hormuz reopening,after,Brent -> INRUSD,49,,
+Hormuz reopening,after,Brent -> NIFTY,49,,
+Hormuz re-closure,before,D_tanker -> Brent,120,0.4553068922097659,0.6070758562796879
+Hormuz re-closure,before,D_tanker -> Brent_WTI,120,0.013142249328633497,0.05256899731453399
+Hormuz re-closure,before,Brent -> INRUSD,120,0.626264543554307,0.626264543554307
+Hormuz re-closure,before,Brent -> NIFTY,120,0.3752786916765272,0.6070758562796879
+Hormuz re-closure,after,D_tanker -> Brent,30,,
+Hormuz re-closure,after,D_tanker -> Brent_WTI,30,,
+Hormuz re-closure,after,Brent -> INRUSD,30,,
+Hormuz re-closure,after,Brent -> NIFTY,30,,
+Saudi blockade,before,D_tanker -> Brent,120,0.545916729020674,0.664890061299894
+Saudi blockade,before,D_tanker -> Brent_WTI,120,0.01083281502148124,0.04333126008592496
+Saudi blockade,before,Brent -> INRUSD,120,0.664890061299894,0.664890061299894
+Saudi blockade,before,Brent -> NIFTY,120,0.3464514113552193,0.664890061299894
+Saudi blockade,after,D_tanker -> Brent,25,,
+Saudi blockade,after,D_tanker -> Brent_WTI,25,,
+Saudi blockade,after,Brent -> INRUSD,25,,
+Saudi blockade,after,Brent -> NIFTY,25,,

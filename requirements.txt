@@ -1,19 +1,18 @@
-# API server
-fastapi
-uvicorn
-
 # Data processing and analysis
 numpy
 pandas
 xlrd  # reads the EIA .xls spot-price files
+openpyxl  # GSCPI and RBI CPI .xlsx files
 scipy
-statsmodels  # unit roots, Johansen, VECM, Granger
-arch  # ADF / Phillips–Perron / KPSS
-
-# Notebook/EDA support
+statsmodels  # unit roots, Johansen, Granger
+arch  # ADF / Phillips-Perron / KPSS
 matplotlib
+
+# Notebooks
 ipython
-yfinance  # gold prices (GC=F) for scripts/download_gold.py
-openpyxl  # GSCPI .xlsx
-nbclient  # executes the transmission notebooks
+nbclient
 ipykernel
+
+# Data downloads
+yfinance  # index closes and INR per USD
+requests
